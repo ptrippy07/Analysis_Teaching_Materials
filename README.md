@@ -29,8 +29,8 @@ Each link opens a separate PDF. Homework numbers identify the assignment; week n
 - [Homework Solutions](homework-solutions/): solutions organized by tutorial week and homework number.
 - [Tutorial Solutions](tutorial-solutions/): worked solutions and teaching notes corresponding to the tutorial exercises.
 - [Tutorial Exercises / Extra Questions](tutorial-exercises/): student-facing worksheets without point allocations.
+- [Exam Preparation Materials](https://github.com/ptrippy07/Analysis_Teaching_Materials/tree/main/Exam%20Preparation%20Materials): mock exams and a final exam practice sheet alongside worked solutions. 
 
-The Week 5 exercises and their solutions use the expanded question set, including additional questions on equivalence relations and well-defined operations. This is a selected collection rather than a complete archive of the semester.
 
 ## Course context
 
